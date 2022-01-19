@@ -40,9 +40,8 @@ Airtel has been blocking other sites on Cloudflare for several years, but the Gi
 Probably in the hundreds. This is especially impacting the developer community in India.
 
 9. **What can Cloudflare do about this**?
-
-  1. Since Cloudflare is partnering with Airtel, they need to talk to Airtel and get them to fix their configuration. 
-  2. Publish a transparency report detailing the impact (number of websites) and duration of the issue.
+  -  Since Cloudflare is partnering with Airtel, they need to talk to Airtel and get them to fix their configuration. 
+  - Publish a transparency report detailing the impact (number of websites) and duration of the issue.
 
 10. **What can Airtel do about this**?
 
@@ -59,3 +58,11 @@ Quoting recommendations [from the Internet Freedom Foundation](https://internetf
 >- That MeitY in coordination with DoT may institute a proactive process through an online portal for disclosures of website blocking orders.
 >- That when DoT and MeitY receive a court order requiring them to block a particular website, URL or application, a copy of the relevant court order be disclosed as well.
 >- That this disclosure be made on a quarterly basis to ensure transparency in the issuance of these orders as well as to ensure that over-broad censorship of online speech is curtailed.
+
+13. How do I get notified of any updates?
+
+You can watch this repository for any releases (`Watch->Custom->Releases->Apply`):
+
+![](https://i.imgur.com/y907e3r.png)
+
+Or follow [@captn3m0](https://twitter.com/captn3m0) on Twitter.
