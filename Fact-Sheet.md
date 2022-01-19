@@ -30,11 +30,11 @@ This is very likely caused by a mis-configuration at Airtel end, where they're b
 
 7. **How long has this been going on?**
 
-Airtel has been blocking other sites on Cloudflare for several years, but the GitHub Pages specific block seems to have been noticed over the last few years.
+Airtel has been blocking other sites on Cloudflare for several years (such as [this case](https://medium.com/@karthikb351/airtel-is-sniffing-and-censoring-cloudflares-traffic-in-india-and-they-don-t-even-know-it-90935f7f6d98#.qhz2i0zf7)), but the GitHub Pages specific block seems to have been noticed over the last few years - we don't have an exact date.
 
 8. **How many such sites are impacted**?
 
-Probably in the hundreds. This is especially impacting the developer community in India.
+Probably in the hundreds. This is especially impacting the developer community in India. Our current list is almost at 50 verified cases.
 
 9. **What can Cloudflare do about this**?
   -  Since Cloudflare is partnering with Airtel, they need to talk to Airtel and get them to fix their configuration. 
@@ -42,7 +42,7 @@ Probably in the hundreds. This is especially impacting the developer community i
 
 10. **What can Airtel do about this**?
 
-Fix their mis-configured block.
+Fix their mis-configured block and provide an explanation to the DoT on what went wrong.
 
 11. **What can GitHub do about this**?
 
@@ -56,7 +56,7 @@ Quoting recommendations [from the Internet Freedom Foundation](https://internetf
 >- That when DoT and MeitY receive a court order requiring them to block a particular website, URL or application, a copy of the relevant court order be disclosed as well.
 >- That this disclosure be made on a quarterly basis to ensure transparency in the issuance of these orders as well as to ensure that over-broad censorship of online speech is curtailed.
 
-13. How do I get notified of any updates?
+13. **How do I get notified of any updates?**
 
 You can watch this repository for any releases (`Watch->Custom->Releases->Apply`):
 
