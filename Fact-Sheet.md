@@ -1,6 +1,3 @@
-Fact Sheet
-==========
-
 1. **What is the issue?**
 
 Many websites hosted by a combination of [Cloudflare](https://cloudflare.com) and [GitHub Pages](https://pages.github.com) are getting blocked in India for no reason.
